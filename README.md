@@ -110,24 +110,22 @@ Currently     → Improving full-stack development skills
 
 <div align="center">
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=osama-build&show_icons=true&theme=github_dark&hide_border=true&title_color=22D3EE&icon_color=22D3EE" alt="GitHub statistics"/>
+<img width="48%" src="https://github-readme-stats-fast.vercel.app/api?username=osama-build&show_icons=true&theme=github_dark&hide_border=true&title_color=22D3EE&icon_color=22D3EE" alt="GitHub statistics"/>
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=osama-build&layout=compact&theme=github_dark&hide_border=true&title_color=22D3EE" alt="Most used languages"/>
+<img width="48%" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=osama-build&layout=compact&theme=github_dark&hide_border=true&title_color=22D3EE&langs_count=8" alt="Most used languages"/>
 
 </div>
-
 ---
 
 ## Let's Connect
 
-I'm open to internship and junior developer opportunities, as well as collaborations on web development projects.
+I'm open to connecting with developers, discussing web development ideas, and collaborating on useful projects.
 
 <div align="center">
-
-**[Portfolio](https://muhamamd-osama-portfolio-ziuy.vercel.app/) • [LinkedIn](https://www.linkedin.com/in/osamadev-builds/) • [GitHub](https://github.com/usamaanwr) • [Email](mailto:osamadev48@gmail.com)**
 
 <br/>
 
 *Building, learning, and improving — one project at a time.*
 
+</div>
 </div>
