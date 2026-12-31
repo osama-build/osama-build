@@ -9,10 +9,10 @@
 
 <br/>
 
-<a href="https://muhamamd-osama-portfolio-ziuy.vercel.app/">
+<a href="https://osamabuild.dev/">
   <img src="https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=vercel&logoColor=22D3EE" alt="Portfolio"/>
 </a>
-<a href="https://www.linkedin.com/in/osamadev-builds/">
+<a href="https://https://www.linkedin.com/in/osama-build/">
   <img src="https://img.shields.io/badge/LinkedIn-0F172A?style=for-the-badge&logo=linkedin&logoColor=22D3EE" alt="LinkedIn"/>
 </a>
 <a href="mailto:osamadev48@gmail.com">
@@ -86,7 +86,7 @@ I'm currently looking for a **junior developer or internship opportunity** where
 </p>
 
 <p align="center">
-  <a href="https://muhamamd-osama-portfolio-ziuy.vercel.app/">
+  <a href="https://osamabuild.dev/">
     <b>View My Work →</b>
   </a>
 </p>
@@ -110,9 +110,9 @@ Currently     → Improving full-stack development skills
 
 <div align="center">
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=usamaanwr&show_icons=true&theme=github_dark&hide_border=true&title_color=22D3EE&icon_color=22D3EE" alt="GitHub statistics"/>
+<img width="48%" src="https://github-readme-stats.vercel.app/api?username=osama-build&show_icons=true&theme=github_dark&hide_border=true&title_color=22D3EE&icon_color=22D3EE" alt="GitHub statistics"/>
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=usamaanwr&layout=compact&theme=github_dark&hide_border=true&title_color=22D3EE" alt="Most used languages"/>
+<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=osama-build&layout=compact&theme=github_dark&hide_border=true&title_color=22D3EE" alt="Most used languages"/>
 
 </div>
 
